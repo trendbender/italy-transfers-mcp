@@ -1,0 +1,34 @@
+name: italy-transfers
+displayName: Italy Transfers
+description: Real-time train, bus, ferry and private transfer prices between 40+ Italian cities. Find the cheapest transport options and best travel days with live data updated daily.
+version: 1.0.0
+homepage: https://italyfare.com
+license: MIT
+
+server:
+  type: http
+  url: https://italyfare.com/mcp
+
+tools:
+  - name: search_italy_transport
+    description: Search for train, bus, ferry and private transfer options between two Italian cities with live prices
+  - name: list_italy_routes
+    description: List all available transport routes between Italian cities (71+ routes)
+  - name: get_route_info
+    description: Get detailed price ranges and travel times for a specific route
+  - name: get_cheapest_travel_day
+    description: Find the cheapest day of the week to travel between two Italian cities
+
+categories:
+  - travel
+  - transportation
+  - italy
+
+tags:
+  - italy
+  - train
+  - bus
+  - transfer
+  - travel
+  - prices
+  - transport
